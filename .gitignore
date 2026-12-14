@@ -1,0 +1,14 @@
+# Solo se versionan futbol/ y tormentas/ — bar/ queda fuera a propósito
+/bar/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.bak
+*.bak.*
+*~
+
+# Estado en runtime / archivos temporales
+*.log
+.DS_Store
